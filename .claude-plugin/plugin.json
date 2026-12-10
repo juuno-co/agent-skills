@@ -1,0 +1,20 @@
+{
+  "name": "juuno-app-builder",
+  "displayName": "Juuno App Builder",
+  "version": "6.1.0",
+  "description": "Build, preview, verify, and publish Juuno digital signage apps with App SDK v6 (contract 6.0).",
+  "author": {
+    "name": "Juuno",
+    "url": "https://juuno.co"
+  },
+  "homepage": "https://juuno.co",
+  "repository": "https://github.com/juuno-co/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "juuno",
+    "digital-signage",
+    "app-sdk",
+    "mcp",
+    "agent-skills"
+  ]
+}

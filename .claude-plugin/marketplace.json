@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "juuno",
+  "version": "6.1.0",
+  "description": "Official Juuno agent skills and MCP plugin marketplace.",
+  "owner": {
+    "name": "Juuno",
+    "email": "support@juuno.co"
+  },
+  "plugins": [
+    {
+      "name": "juuno-app-builder",
+      "description": "Build, preview, verify, and publish Juuno digital signage apps with App SDK v6 (contract 6.0).",
+      "version": "6.1.0",
+      "source": "./"
+    }
+  ]
+}

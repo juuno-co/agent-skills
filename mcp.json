@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "juuno-docs": {
+      "type": "http",
+      "url": "https://app.juuno.co/mcp/docs"
+    },
+    "juuno": {
+      "type": "http",
+      "url": "https://app.juuno.co/mcp"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "juuno-app-builder",
+  "version": "6.1.0",
+  "description": "Build, preview, verify, and publish Juuno digital signage apps with App SDK v6 (contract 6.0).",
+  "skills": [
+    "./skills/juuno-app-builder"
+  ],
+  "mcp": "./mcp.json"
+}
